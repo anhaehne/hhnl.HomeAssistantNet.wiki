@@ -43,4 +43,4 @@ Check the [Home Assistant integration documentation](https://www.home-assistant.
 Example: [LG webOS Smart TV - HomeAssistant](https://www.home-assistant.io/integrations/webostv/#service-webostvcommand)
 
 # Next
-Take a look at: [Schedules](../Schedules)
+Take a look at: [Schedules](Schedules)
