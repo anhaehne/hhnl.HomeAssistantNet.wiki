@@ -71,7 +71,7 @@ public async Task MyFirstAutomation(Entities.SunSun sun)
 
 ### Schedules
 
-You can specify schedules to run your automations. See: [Schedules](../Schedules)
+You can specify schedules to run your automations. See: [Schedules](Schedules)
 
 ### Manual
 
