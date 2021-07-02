@@ -123,4 +123,4 @@ The following policies are supported:
 - `ReentryPolicy.CancelPrevious` and `ReentryPolicy.Queue` will only ever queue one execution. If an execution is already queued, the next execution triggered will simply be discarded. 
 
 # Next
-Take a look at: [Entities](../Entities)
+Take a look at: [Entities](Entities)
