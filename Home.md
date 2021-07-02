@@ -26,4 +26,11 @@ If you now open the project and build for the first time, the Home Assistant ent
 
 If this didn't work, check your build output for errors.
 
-# Next steps: 
+## Deploy Changes
+Once you have saved your changes and tested them locally, you can deploy them by going to the Home Assistant Add-on UI and click `Build & Deploy`
+![Part of the add on ui showing the build and deploy button in the top right corner.](https://github.com/anhaehne/hhnl.HomeAssistantNet/blob/main/c_sharp_for_home_assistant/docs/images/build-and-deploy.png?raw=true "Build and deploy button location")
+
+Pressing the button will disconnect all connected automation hosts and start the build. Once the build is finished the new version will be started and your changes are deployed. If the build fails you can check the log in the Add-on log. Displaying the build log in the UI is a planned feature.
+
+# Next 
+Take a look at: [Automations](../Automations)
