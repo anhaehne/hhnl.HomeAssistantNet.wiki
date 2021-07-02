@@ -33,4 +33,4 @@ Once you have saved your changes and tested them locally, you can deploy them by
 Pressing the button will disconnect all connected automation hosts and start the build. Once the build is finished the new version will be started and your changes are deployed. If the build fails you can check the log in the Add-on log. Displaying the build log in the UI is a planned feature.
 
 # Next 
-Take a look at: [Automations](../Automations)
+Take a look at: [Automations](Automations)
