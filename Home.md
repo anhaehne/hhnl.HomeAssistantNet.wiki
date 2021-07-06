@@ -16,9 +16,11 @@ To develop locally we have to provide the Home Assistant hostname/ip, an access 
 
 `dotnet user-secrets set "HOME_ASSISTANT_API" "http://<home-assistant-ip>:8123/"`
 
-`dotnet user-secrets set "SUPERVISOR_TOKEN" "<you-access-token>"`
+`dotnet user-secrets set "SUPERVISOR_TOKEN" "<your-access-token>"`
 
 `dotnet user-secrets set "SupervisorUrl" "http://<home-assistant-ip>:20777"`
+
+To create an access token, go to your Home Assistant profile, scroll all the way down to 'Long-Lived Access Token' and click 'Create Token'.
 
 If you now open the project and build for the first time, the Home Assistant entities are fetched and classes generated.
 
