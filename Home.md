@@ -1,3 +1,5 @@
+
+
 # How to install
 1. Add `https://github.com/anhaehne/hhnl.HomeAssistantNet` to your repositories under `Supervisor > Add-on Store > 3 dots top right > Repositories`
 2. Click the Add-on named `C#` and install it. (This can currently take some time since the application is build during this process. Later releases will include a pre build application.)
@@ -5,6 +7,7 @@
 4. You have to make your config folder accessable. This can be achieved with a network share. An `Samba share` Add-on is available in the Add-on Store. 
 
 ## Setup development environment
+### NOTE: You need the .net 6 preview SDK. See: https://dotnet.microsoft.com/download/dotnet/6.0
 
 Open the project source folder in the config folder `\\<your-homeassistant-host>\config\c-sharp-for-homeassistant\source\`. If the folder doesn't exist make sure you have started the Add-on. 
 
