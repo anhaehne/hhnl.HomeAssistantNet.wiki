@@ -20,7 +20,8 @@ protected override void ConfigureHost(IHostBuilder hostBuilder)
 ```
 
 ### Step 3: Configure serilog
-Add a new `appsettings.json` file in your project and add the following: 
+Add a new `appsettings.json` file in your project. Make sure you set the `Copy to Output Directory` in the properties to `Copy always`. 
+Add the following: 
 ``` json
 {
   "FileLogging": {
