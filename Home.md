@@ -7,7 +7,7 @@
 4. You have to make your config folder accessable. This can be achieved with a network share. An `Samba share` Add-on is available in the Add-on Store. 
 
 ## Setup development environment
-### NOTE: You need the .net 6 preview SDK. See: https://dotnet.microsoft.com/download/dotnet/6.0
+### NOTE: You need the .net 6 SDK. See: https://dotnet.microsoft.com/download/dotnet/6.0
 
 Open the project source folder in the config folder `\\<your-homeassistant-host>\config\c-sharp-for-homeassistant\source\`. If the folder doesn't exist make sure you have started the Add-on. 
 
