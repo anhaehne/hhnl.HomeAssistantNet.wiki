@@ -1,5 +1,15 @@
 # Requirements
+
+## Architecture
 Docker on `linux/amd64` or `linux/arm64`. If you want to run this on a raspberry pi (4 or 3) make sure you've installed the 64bit version of your operating system.
+
+## Diskspace
+
+| Component     | Size          |
+| ------------- | ------------- |
+| Docker image  | 761MB         |
+| Source code  | ~ 10MB  |
+| Deployed app | ~ 5MB |
 
 # How to install
 1. Add `https://github.com/anhaehne/hhnl.HomeAssistantNet` to your repositories under `Supervisor > Add-on Store > 3 dots top right > Repositories`
